@@ -1,0 +1,148 @@
+{
+  "profile": {
+    "companyName": "杭州市实业投资集团有限公司",
+    "shortName": "杭实集团",
+    "isListed": false,
+    "stockCode": "",
+    "website": "https://www.hziam.com/",
+    "industry": "国有产业投资",
+    "subIndustry": "产业投资管理、大宗贸易、先进制造",
+    "scale": "超大型",
+    "mainBusiness": "以工业企业为底层资产，专注产业投资发展的国有投资集团。业务涵盖产业投资、大宗贸易、产业园区、实体制造等板块。",
+    "products": [
+      "产业投资服务",
+      "大宗商品贸易",
+      "产业园区运营",
+      "资产管理"
+    ],
+    "targetCustomers": [
+      "政府产业引导基金",
+      "战略性新兴产业企业",
+      "专精特新企业",
+      "产业链上下游企业"
+    ],
+    "businessModel": "基金投资+产业赋能+园区运营+实体制造",
+    "rating": "AAA",
+    "tags": ["世界500强", "国企", "产业投资", "专精特新", "低空经济"],
+
+    "summary": "",
+
+    "registration": {
+      "foundedDate": "2001年",
+      "registeredCapital": "60亿元",
+      "paidInCapital": "60亿元",
+      "ownershipType": "杭州市国资委直属国有独资企业",
+      "branches": {
+        "count": "34家直接参控股企业，116家全级次控股企业",
+        "locations": ["杭州", "全国布局", "海外拓展"]
+      },
+      "legalRisks": "无重大司法风险记录",
+      "operatingAnomalies": "无经营异常记录",
+      "penalties": "无重大行政处罚记录",
+      "summary": "杭实集团成立于2001年，是杭州市政府直属的国有全资大型投资集团。公司治理规范，无重大法律风险。2024年首次跻身《财富》世界500强（第402位），是杭州首家入围世界500强的市属国企。"
+    },
+
+    "policyAnalysis": {
+      "isSpecialized": true,
+      "isDigitalTransformation": true,
+      "isESG": true,
+      "isHighTech": false,
+      "policySupportLevel": "高",
+      "leverageStrategy": "深度布局专精特新赛道，组建10亿元专精特新基金；设立30亿元杭州市专精特新产业基金；13个投资项目入选第七批专精特新'小巨人'企业名单。可作为政策热点切入，强调符合国家战略方向。"
+    },
+
+    "timing": {
+      "currentPhase": "扩张升级期",
+      "evidence": "1) 2024年首次上榜世界500强，进入全新发展阶段；2) 实施'六大提升行动'（党建引领、科技强基、招投联动、海外拓展、人才焕新、体制改革）；3) 2025年投资总额115亿元，新投专精特新企业18家；4) 成立科技产业部、数字中心等新部门，组织架构变革；5) 低空经济、合成生物、人工智能等前沿产业布局加速。",
+      "entryStrategy": "扩张期强调规模化、协同效应、数字化转型。切入点：集团统一门户可支撑多层级企业管理，提升协同效率；数据中台可支撑'实业智投'等数字化平台扩展；信创国产化符合国企政策要求。"
+    },
+
+    "creditRisk": {
+      "legalRisk": "低",
+      "operationalRisk": "低",
+      "creditRating": "AAA（主体信用等级）",
+      "warnings": [],
+      "salesAdvice": "作为世界500强国企，信用良好，预算充足。决策链条较长，需要走招投标流程。建议：1) 提前了解招采流程（官网有招采平台入口）；2) 关注数字化主管部门（数字科技部/科技数据部）；3) 可从政策热点（信创、专精特新）切入；4) 准备充分的案例和国企实施经验。"
+    },
+
+    "organization": {
+      "type": "国企/央企",
+      "decisionChain": "董事会→董事长（钮健）→总经理（郭东晓）→分管副总→职能部门负责人。数字化相关由科技数据部（数字中心）牵头。重大采购需招投标流程。",
+      "keyPersons": [
+        {"name": "钮健", "position": "党委书记、董事长"},
+        {"name": "郭东晓", "position": "党委副书记、副董事长、总经理"},
+        {"name": "任海锋", "position": "党委副书记、副总经理、董事"}
+      ],
+      "salesStrategy": "国企决策流程化、多层级。策略：1) 找到关键部门（数字科技部/科技数据部）；2) 从政策热点切入（信创、国产化、数字化转型）；3) 强调国企案例和合规性；4) 准备招投标资质；5) 多层级沟通，打好基础。"
+    },
+
+    "strategy": {
+      "phase": "成熟扩张期",
+      "growthStage": "世界500强阶段",
+      "competitivePosition": "行业领先地位",
+      "digitalMaturity": "中高",
+      "analysisPath": "Path A",
+      "informationQuality": "高",
+      "expansionSignals": [
+        "2024年首次上榜世界500强（第402位）",
+        "实施'六大提升行动'战略升级",
+        "2025年投资115亿元，新投专精特新企业18家",
+        "新设科技产业部、数字中心",
+        "组建67支产业基金，规模超600亿元",
+        "成立杭州低空产业发展有限公司",
+        "海外拓展战略启动"
+      ],
+      "contractionSignals": [],
+      "riskSignals": []
+    },
+
+    "techStack": {
+      "current": [
+        "OA系统（近100支审批流程）",
+        "EAS系统",
+        "物流系统",
+        "资金系统",
+        "实业智投数字平台",
+        "合规超脑系统",
+        "招采平台（招必得）",
+        "低空经济管理平台"
+      ],
+      "inferred": [
+        "已有OA、EAS等基础系统",
+        "自研'实业智投'数字平台，有开发能力",
+        "关注信创国产化",
+        "低空经济平台采用'三张网'统一管理架构"
+      ],
+      "maturity": "中高",
+      "direction": "数字化转型、信创国产化、数据中台、AI赋能"
+    },
+
+    "keyMetrics": [
+      {"label": "2024年世界500强排名", "value": "第402位", "trend": null},
+      {"label": "2024年营业收入", "value": "373.98亿美元（约2841.8亿元）", "trend": null},
+      {"label": "2024年合并利润", "value": "40.4亿元", "trend": null},
+      {"label": "2024年总资产", "value": "933.79亿元", "trend": null},
+      {"label": "注册资本", "value": "60亿元", "trend": null},
+      {"label": "全级次控股企业", "value": "116家", "trend": null},
+      {"label": "直接参控股企业", "value": "34家", "trend": null},
+      {"label": "产业基金规模", "value": "600亿元+", "trend": null},
+      {"label": "专精特新基金", "value": "10亿元", "trend": null},
+      {"label": "专精特新'小巨人'投资项目", "value": "13个", "trend": null}
+    ],
+
+    "metadata": {
+      "createdAt": "2026-03-10",
+      "updatedAt": "2026-03-10",
+      "createdBy": "init-project skill",
+      "version": "1.0",
+      "sources": [
+        "https://www.hziam.com/",
+        "https://www.hziam.com/ldbz.jhtml",
+        "https://www.hziam.com/cgqy.jhtml",
+        "https://www.qcc.com/investor/64e4ac454f09085bf1f114581e110ae3.html",
+        "https://www.caifuzhongwen.com/fortune500/gongsi/global500/2024/869.htm"
+      ],
+      "confidence": 90
+    }
+  }
+}
